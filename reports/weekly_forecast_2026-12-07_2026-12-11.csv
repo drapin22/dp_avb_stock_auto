@@ -1,0 +1,22 @@
+Date,WeekStart,TargetDate,ModelVersion,Ticker,Region,HorizonDays,ER_Pct,Notes,Adj_ER_Pct,EngineStatus,CalibApplied,CalibReason,LastError,RankSignal,score_0_100,confidence_tier,AdjERPct,Reliability,VolScale
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,WINE,RO,5,1.814,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,44.8,LOW,4.5,0.448,1.85
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,EL,RO,5,2.1364,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,52.8,MEDIUM,4.5,0.527,1.1
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,AG,RO,5,1.3483,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,44.4,LOW,4.5,0.444,0.0
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,H2O,RO,5,1.8679,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,46.1,MEDIUM,4.5,0.461,1.388
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,SNN,RO,5,-0.2971,weekly auto-forecast,-0.7397,OK,yes,ridge+calib+reliability+regime,,,44.6,LOW,-0.7397,0.446,0.91
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,AQ,RO,5,1.3684,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,45.0,MEDIUM,4.5,0.45,3.793
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,SNP,RO,5,2.0635,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,51.0,MEDIUM,4.5,0.51,1.289
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,TRP,RO,5,1.3924,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,45.8,MEDIUM,4.5,0.458,1.322
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,AROBS,RO,5,1.4064,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,46.3,MEDIUM,4.5,0.463,0.319
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,FP,RO,5,1.9525,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,48.2,MEDIUM,4.5,0.482,0.812
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,TLV,RO,5,1.9687,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,48.6,MEDIUM,4.5,0.486,1.147
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,ALR,RO,5,1.7399,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,43.0,LOW,4.5,0.43,0.582
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,GSH,RO,5,1.256,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,41.4,LOW,4.5,0.414,0.025
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,HAI,RO,5,-1.5629,weekly auto-forecast,-4.5,OK,yes,ridge+calib+reliability+regime,,,38.6,LOW,-4.5,0.386,0.0
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,NRF,RO,5,1.3319,weekly auto-forecast,4.5,OK,yes,ridge+calib+reliability+regime,,,43.9,LOW,4.5,0.439,0.0
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,BATE.DE,EU,5,0.7726,weekly auto-forecast,2.7252,OK,yes,ridge+calib+reliability+regime,,,42.0,LOW,2.7252,0.42,1.0
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,LHA.DE,EU,5,1.5703,weekly auto-forecast,4.0,OK,yes,ridge+calib+reliability+regime,,,43.6,LOW,4.0,0.436,1.0
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,BABA,US,5,1.3638,weekly auto-forecast,5.0,OK,yes,ridge+calib+reliability+regime,,,40.4,LOW,5.0,0.404,1.0
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,JD,US,5,1.5248,weekly auto-forecast,5.0,OK,yes,ridge+calib+reliability+regime,,,45.2,MEDIUM,5.0,0.452,1.0
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,NIO,US,5,1.3814,weekly auto-forecast,5.0,OK,yes,ridge+calib+reliability+regime,,,40.9,LOW,5.0,0.409,1.0
+2026-12-06,2026-12-07,2026-12-11,StockD_V11.0,PATH,US,5,0.7167,weekly auto-forecast,2.4613,OK,yes,ridge+calib+reliability+regime,,,43.1,LOW,2.4613,0.431,1.0
